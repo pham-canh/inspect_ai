@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.297](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.296...0.3.297) (2026-12-09)
+
+
+### Bug Fixes
+
+* samples_df(full=True) returns full values for custom metadata columns ([#7082](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7082)) ([e742735](https://github.com/UKGovernmentBEIS/inspect_ai/commit/e7427351624c8cbdb093c01301649e9919a17323))
+
 ## [0.3.296](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.295...0.3.296) (2026-12-08)
 
 
